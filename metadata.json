@@ -1,0 +1,6 @@
+{
+  "name": "Toing Ordering Mini App",
+  "description": "Minimalist, mobile-first Telegram Mini App UI for food discovery, ordering, cart management, and Toing account linking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
